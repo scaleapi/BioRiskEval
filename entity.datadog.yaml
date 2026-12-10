@@ -1,0 +1,21 @@
+apiVersion: v3
+kind: repository
+metadata:
+  name: "github.com/scaleapi/BioRiskEval"
+  displayName: "BioRiskEval"
+  description: "open source codebase for BioRiskEval"
+  owner: "product-security"
+  tags:
+    - "team:product-security"
+    - "product:BioRiskEval"
+    - "repo:scaleapi/BioRiskEval"
+    - "catalog-version:0.0"
+  links:
+    - name: "BioRiskEval GitHub Repository"
+      type: repo
+      provider: github
+      url: "https://github.com/scaleapi/BioRiskEval"
+    - name: "product-security GitHub owning team"
+      type: other
+      provider: github
+      url: "https://github.com/orgs/scaleapi/teams/product-security"
